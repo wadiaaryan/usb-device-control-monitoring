@@ -1,0 +1,120 @@
+[2026-05-10 17:36:26] [INFO] ============================================================
+[2026-05-10 17:36:26] [INFO]     USB DEVICE CONTROL & MONITORING FRAMEWORK
+[2026-05-10 17:36:26] [INFO] ============================================================
+[2026-05-10 17:36:26] [INFO] SIMULATION MODE - Demonstrating all features
+[2026-05-10 17:36:26] [INFO] Press CTRL+C to stop
+
+[2026-05-10 17:36:26] [INFO] 
+============================================================
+[2026-05-10 17:36:26] [INFO] [EVENT] USB Device Connected
+[2026-05-10 17:36:26] [INFO]   Name       : Kingston DataTraveler
+[2026-05-10 17:36:26] [INFO]   Vendor ID  : 0951
+[2026-05-10 17:36:26] [INFO]   Product ID : 1666
+[2026-05-10 17:36:26] [INFO]   Serial No  : KNGTN12345
+[2026-05-10 17:36:26] [SECURITY]   [✓ ALLOWED] Authorized: IT Department
+[2026-05-10 17:36:26] [SECURITY]   [ACTION] Device access GRANTED
+[2026-05-10 17:36:26] [AUDIT] 
+  [AUDIT] Starting file transfer audit for Kingston DataTraveler...
+[2026-05-10 17:36:26] [FILE]     File: report.pdf | Size: 2.4 MB | Action: COPIED | Direction: PC -> USB
+[2026-05-10 17:36:26] [ALERT]     [SUSPICIOUS] Large file or executable detected: report.pdf
+[2026-05-10 17:36:26] [FILE]     File: database.xlsx | Size: 15.7 MB | Action: COPIED | Direction: PC -> USB
+[2026-05-10 17:36:26] [ALERT]     [SUSPICIOUS] Large file or executable detected: database.xlsx
+[2026-05-10 17:36:26] [FILE]     File: virus.exe | Size: 800 KB | Action: DELETED | Direction: USB -> PC
+[2026-05-10 17:36:26] [ALERT]     [SUSPICIOUS] Large file or executable detected: virus.exe
+[2026-05-10 17:36:26] [FILE]     File: passwords.txt | Size: 5 KB | Action: MODIFIED | Direction: PC -> USB
+[2026-05-10 17:36:26] [ALERT]     [SUSPICIOUS] Large file or executable detected: passwords.txt
+[2026-05-10 17:36:26] [FILE]     File: project.docx | Size: 1.2 MB | Action: COPIED | Direction: USB -> PC
+[2026-05-10 17:36:26] [AUDIT]   [AUDIT] Audit complete. Suspicious files found: 4
+[2026-05-10 17:36:26] [INFO] ============================================================
+
+[2026-05-10 17:36:29] [INFO] [EVENT] USB Device Removed: Kingston DataTraveler
+
+[2026-05-10 17:36:32] [INFO] 
+============================================================
+[2026-05-10 17:36:32] [INFO] [EVENT] USB Device Connected
+[2026-05-10 17:36:32] [INFO]   Name       : BadUSB Device
+[2026-05-10 17:36:32] [INFO]   Vendor ID  : 1234
+[2026-05-10 17:36:32] [INFO]   Product ID : 5678
+[2026-05-10 17:36:32] [INFO]   Serial No  : FAKE99999
+[2026-05-10 17:36:32] [SECURITY]   [✗ BLOCKED] Matches blocklist: BadUSB Device
+[2026-05-10 17:36:32] [SECURITY]   [ACTION] Device access DENIED
+[2026-05-10 17:36:32] [INFO] ============================================================
+
+[2026-05-10 17:36:35] [INFO] [EVENT] USB Device Removed: BadUSB Device
+
+[2026-05-10 17:36:37] [INFO] 
+============================================================
+[2026-05-10 17:36:37] [INFO] [EVENT] USB Device Connected
+[2026-05-10 17:36:37] [INFO]   Name       : SanDisk Cruzer Blade
+[2026-05-10 17:36:37] [INFO]   Vendor ID  : 0781
+[2026-05-10 17:36:37] [INFO]   Product ID : 5567
+[2026-05-10 17:36:37] [INFO]   Serial No  : SNDSK67890
+[2026-05-10 17:36:37] [SECURITY]   [✓ ALLOWED] Authorized: Manager
+[2026-05-10 17:36:37] [SECURITY]   [ACTION] Device access GRANTED
+[2026-05-10 17:36:37] [AUDIT] 
+  [AUDIT] Starting file transfer audit for SanDisk Cruzer Blade...
+[2026-05-10 17:36:37] [FILE]     File: report.pdf | Size: 2.4 MB | Action: COPIED | Direction: PC -> USB
+[2026-05-10 17:36:37] [ALERT]     [SUSPICIOUS] Large file or executable detected: report.pdf
+[2026-05-10 17:36:37] [FILE]     File: database.xlsx | Size: 15.7 MB | Action: COPIED | Direction: PC -> USB
+[2026-05-10 17:36:37] [ALERT]     [SUSPICIOUS] Large file or executable detected: database.xlsx
+[2026-05-10 17:36:37] [FILE]     File: virus.exe | Size: 800 KB | Action: DELETED | Direction: USB -> PC
+[2026-05-10 17:36:37] [ALERT]     [SUSPICIOUS] Large file or executable detected: virus.exe
+[2026-05-10 17:36:37] [FILE]     File: passwords.txt | Size: 5 KB | Action: MODIFIED | Direction: PC -> USB
+[2026-05-10 17:36:37] [ALERT]     [SUSPICIOUS] Large file or executable detected: passwords.txt
+[2026-05-10 17:36:37] [FILE]     File: project.docx | Size: 1.2 MB | Action: COPIED | Direction: USB -> PC
+[2026-05-10 17:36:37] [AUDIT]   [AUDIT] Audit complete. Suspicious files found: 4
+[2026-05-10 17:36:37] [INFO] ============================================================
+
+[2026-05-10 17:36:40] [INFO] [EVENT] USB Device Removed: SanDisk Cruzer Blade
+
+[2026-05-10 17:36:42] [INFO] 
+============================================================
+[2026-05-10 17:36:42] [INFO] [EVENT] USB Device Connected
+[2026-05-10 17:36:42] [INFO]   Name       : Mystery USB Device
+[2026-05-10 17:36:42] [INFO]   Vendor ID  : ABCD
+[2026-05-10 17:36:42] [INFO]   Product ID : 9999
+[2026-05-10 17:36:42] [INFO]   Serial No  : NEW11111
+[2026-05-10 17:36:42] [SECURITY]   [✗ BLOCKED] Unknown device - not in allowlist
+[2026-05-10 17:36:42] [SECURITY]   [ACTION] Device access DENIED
+[2026-05-10 17:36:42] [INFO] ============================================================
+
+[2026-05-10 17:36:45] [INFO] [EVENT] USB Device Removed: Mystery USB Device
+
+[2026-05-10 17:36:47] [INFO] 
+============================================================
+[2026-05-10 17:36:47] [INFO] [EVENT] USB Device Connected
+[2026-05-10 17:36:47] [INFO]   Name       : USB Rubber Ducky
+[2026-05-10 17:36:47] [INFO]   Vendor ID  : DEAD
+[2026-05-10 17:36:47] [INFO]   Product ID : BEEF
+[2026-05-10 17:36:47] [INFO]   Serial No  : HACK777
+[2026-05-10 17:36:47] [SECURITY]   [✗ BLOCKED] Matches blocklist: USB Rubber Ducky
+[2026-05-10 17:36:47] [SECURITY]   [ACTION] Device access DENIED
+[2026-05-10 17:36:47] [INFO] ============================================================
+
+[2026-05-10 17:36:50] [INFO] [EVENT] USB Device Removed: USB Rubber Ducky
+
+[2026-05-10 17:36:52] [REPORT] 
+============================================================
+[2026-05-10 17:36:52] [REPORT]            USB SECURITY AUDIT REPORT
+[2026-05-10 17:36:52] [REPORT] ============================================================
+[2026-05-10 17:36:52] [REPORT] 
+  Report Generated: 2026-05-10 17:36:52
+[2026-05-10 17:36:52] [REPORT]   Total Devices Checked: 5
+[2026-05-10 17:36:52] [REPORT]   Allowed: 2
+[2026-05-10 17:36:52] [REPORT]   Blocked: 3
+[2026-05-10 17:36:52] [REPORT]   Suspicious Activities: 8
+[2026-05-10 17:36:52] [REPORT] 
+  Device Activity Summary:
+[2026-05-10 17:36:52] [REPORT]   --------------------------------------------------
+[2026-05-10 17:36:52] [REPORT]   1. Kingston DataTraveler - ALLOWED - Authorized: IT Department
+[2026-05-10 17:36:52] [REPORT]   2. BadUSB Device - BLOCKED - Matches blocklist: BadUSB Device
+[2026-05-10 17:36:52] [REPORT]   3. SanDisk Cruzer Blade - ALLOWED - Authorized: Manager
+[2026-05-10 17:36:52] [REPORT]   4. Mystery USB Device - BLOCKED - Unknown device - not in allowlist
+[2026-05-10 17:36:52] [REPORT]   5. USB Rubber Ducky - BLOCKED - Matches blocklist: USB Rubber Ducky
+[2026-05-10 17:36:52] [REPORT] 
+============================================================
+[2026-05-10 17:36:52] [REPORT]   END OF REPORT
+[2026-05-10 17:36:52] [REPORT] ============================================================
+[2026-05-10 17:36:52] [SYSTEM] 
+[SYSTEM] Full audit log saved to: usb_audit_log.txt
+[2026-05-10 17:36:52] [SYSTEM] [SYSTEM] Program completed successfully!
